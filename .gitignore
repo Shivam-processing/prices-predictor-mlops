@@ -1,0 +1,21 @@
+# Cache and compiled files
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Local MLOps tracking (Do NOT upload)
+mlruns/
+.zen/
+.zenml/
+
+# Datasets and local extracts
+data/
+extracted_data/
+*.zip
+*.csv
+
+# Environments
+.env
+.venv
+venv/
+env/
